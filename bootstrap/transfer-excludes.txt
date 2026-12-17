@@ -1,0 +1,25 @@
+# Runtime data are not part of the upload allowlist (git ls-files).
+.git/
+envs/
+cache/
+tmp/
+runs/
+logs/
+wandb/
+checkpoints/
+datasets/
+videos/
+downloads/
+third_party/
+support/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.jsonl
+*.mp4
+*.webm
+*.whl
+*.tar.gz
+*.bundle

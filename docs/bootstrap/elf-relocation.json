@@ -1,0 +1,111 @@
+{
+  "tool": "patchelf 0.17.2.4",
+  "changes": [
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/functorch/_C.cpython-38-x86_64-linux-gnu.so",
+      "before_sha256": "01410f6afe4694b0d4d2b7776e797f9466e5b06744a8fe95251dd899e58dc060",
+      "after_sha256": "9ca54c70fb0ad2761cf55d572e89e6e27669018c027e8048df4af04f557ea0e2",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN/../torch/lib:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN/../torch/lib:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/_C.cpython-38-x86_64-linux-gnu.so",
+      "before_sha256": "16192c2efd572ca3c432e8890b31287b7695e077b75414df2123b522703bdf22",
+      "after_sha256": "04026681d1dfe59e97d07a48cef013a71cc7b11b06c3e052190cab0517bd747b",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN/lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN/lib"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/bin/protoc",
+      "before_sha256": "5eec58642f7f1649cdd3e2f4204ff1145839a38c4042f6bdd0991abf1bcb6cb0",
+      "after_sha256": "146b79d7558b91e7982aea5a9f2a52dab5bf5f0bf048e555919a450503186826",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN/../lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN/../lib"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/bin/protoc-3.13.0.0",
+      "before_sha256": "5eec58642f7f1649cdd3e2f4204ff1145839a38c4042f6bdd0991abf1bcb6cb0",
+      "after_sha256": "146b79d7558b91e7982aea5a9f2a52dab5bf5f0bf048e555919a450503186826",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN/../lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN/../lib"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/bin/torch_shm_manager",
+      "before_sha256": "65e76514c62e3fbf68d876208026a959d45127e6a4c20fd05e6ebe7412a1f36b",
+      "after_sha256": "01a74ad12f17c5f0425bc941c65cd2adfc558256532065209369c4109691f0f6",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN/../lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN/../lib"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libc10.so",
+      "before_sha256": "caa24c2b35af0c1c5a6dc407db27f0569a5a129549efb1d744cba8443b1c31c6",
+      "after_sha256": "0d182cefbf251bb243957047748aed57afa3c3333fd9112cb9b475032fc504b6",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libc10_cuda.so",
+      "before_sha256": "64e3986f8d60db2f2a73acccf9e0cbd4148dedcb61ba188e4952ff261df396d7",
+      "after_sha256": "850968a9d36413e554ad5800757d764f8363b5449931260a569818b432e30087",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libcaffe2_nvrtc.so",
+      "before_sha256": "c36b67f9ed01fac1e583a7cf30b3d24c2140d583514987439ea34ba2de875eee",
+      "after_sha256": "c63790518be480ce4ef88e48e62acaed107f9137333399eb04987b2aac2165df",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libshm.so",
+      "before_sha256": "4f51a2f3a9bc84379fbd6021fab5c6f87c32bae83456ccfa170cbd3c8e439ff8",
+      "after_sha256": "f3cc92804a6db7e0e0a785cba61493f7e715209d9e0b2a783718f524748d3a4d",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch.so",
+      "before_sha256": "7e043516f2fe95e2cd447b43b0e69005b6491a657d0ab532787f035d46accb17",
+      "after_sha256": "b098039ede2ff638a2541441d0dd589bfab5ad059e5943f98e1e41db996895e3",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so",
+      "before_sha256": "d3077281ec807bc08c2f81d60ffb77f62b42fb70f15e125b2f81014e0ca23759",
+      "after_sha256": "2cd41f7a1d84ba8ba14b882aa8ab2e54f58015f52f0e8aa9f9af424cd7dab3f4",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so",
+      "before_sha256": "4680fc346eb23d2e37b5a36c948e9103e94489d274343968d3b29f15bc04686d",
+      "after_sha256": "e180ef5e2247d14b9350d4e48b4fde4731d1dc410264daffbfa2b01773296baf",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64:/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib/python3.8/site-packages/nvidia/cudnn/lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64:/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/nvidia/cudnn/lib"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_cuda_linalg.so",
+      "before_sha256": "7c492ca24ca882cb0d081bf69c77b9a3e1e84b9cca27bd7b788b8c176c3a063c",
+      "after_sha256": "778feea0fecd081c9695ed81c26a9d1aae6fb084dc90d07fc72648eb7e6657cd",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_global_deps.so",
+      "before_sha256": "7721c90cd3e04caadd3a2764131070e4a035db497c40ee2f4c0c5d08c7454592",
+      "after_sha256": "75c35f8f9b522ae2227217edd614578aab2639141e4519ded60051a8a0b8060b",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64"
+    },
+    {
+      "file": "envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_python.so",
+      "before_sha256": "914d0938b817421adbaa116947882f424debbfc9cf9cf9e4bcb02ed32a0afdad",
+      "after_sha256": "c2c8f91be0ecf702e386c6860dc56fde3b9d7c865b60786de7b0548089fea262",
+      "old_rpath": "/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib:$ORIGIN:/data/zyf/video2door/.repro/blackwell/cuda-12.8/lib64:/data/zyf/video2door/.repro/envs/b1z1-blackwell/lib/python3.8/site-packages/nvidia/cudnn/lib",
+      "new_rpath": "/data/zyf/unifp/envs/unifp/lib:$ORIGIN:/data/zyf/unifp/support/blackwell/cuda-12.8/lib64:/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/nvidia/cudnn/lib"
+    }
+  ],
+  "last_invocation_changes": 15
+}

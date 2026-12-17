@@ -1,0 +1,38 @@
+# Generated state and local tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+.idea/
+.vscode/
+.history/
+.DS_Store
+# Runtime data (also excluded by the explicit transfer allowlist)
+/logs/
+/runs/
+/wandb/
+/ckpt/
+/checkpoints/
+/envs/
+/cache/
+/tmp/
+/datasets/
+/videos/
+/downloads/
+/support/
+/third_party/
+/isaacgym/
+/isaac-gym-preview-4/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.jsonl
+*.mp4
+*.webm
+*.whl
+*.bundle
+*.tar.gz
+*.tar.bz2
+# Keep robot resources, reference images and small reports tracked.

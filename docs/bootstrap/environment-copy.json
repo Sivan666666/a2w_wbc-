@@ -1,0 +1,8 @@
+{
+  "method": "conda-pack 0.8.1 no-archive with dest_prefix; offline",
+  "source": "/data/zyf/video2door/.repro/envs/b1z1-blackwell",
+  "destination": "/data/zyf/unifp/envs/unifp",
+  "seconds": 45.29,
+  "gpu_tests_run": false,
+  "source_files_hashed": 49827
+}

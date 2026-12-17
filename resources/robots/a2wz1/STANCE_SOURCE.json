@@ -1,0 +1,11 @@
+{
+  "base_urdf": "urdf/a2wz1_gym.urdf",
+  "base_sha256": "6fb55418924484ba9d10299abe06179f2c93fec81d0835223cd430b4f0d52b63",
+  "derived_urdf": "urdf/a2wz1_stance.urdf",
+  "derived_sha256": "04f269d5df29d2e7f2e44c9a2beb4e5795266b2477241b0881b5de75e278a40e",
+  "changes": [
+    "Two wrist collision origins: rpy pi/2,0,0 ->0,0,0 to match visual native coordinates",
+    "Fixed rigid-component internal self-collision filter at actor load; retain all movable rear/leg and external collisions"
+  ],
+  "original_source_metadata_sha256": "a920450afd37e6e8e49d6eac3b3e20eeb86d9ce6eccbc844c8267824c63cf281"
+}

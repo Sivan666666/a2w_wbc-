@@ -1,0 +1,170 @@
+{
+  "status": "CPU/static checks passed; GPU runtime not verified",
+  "python": "3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) \n[GCC 13.3.0]",
+  "torch": "2.3.1+sm120",
+  "numpy": "1.23.5",
+  "package_origins": {
+    "legged_gym": "/data/zyf/unifp/code/legged_gym/__init__.py",
+    "isaacgym": "/data/zyf/unifp/third_party/isaacgym/python/isaacgym/__init__.py",
+    "torch": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/torch/__init__.py",
+    "numpy": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/numpy/__init__.py",
+    "params_proto": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/params_proto/__init__.py",
+    "pydelatin": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/pydelatin/__init__.py",
+    "wandb": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/wandb/__init__.py",
+    "tensorboard": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/tensorboard/__init__.py",
+    "scipy": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/scipy/__init__.py",
+    "yaml": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/yaml/__init__.py",
+    "matplotlib": "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/matplotlib/__init__.py"
+  },
+  "robot": {
+    "urdf": "/data/zyf/unifp/code/resources/robots/b2z1/b2z1.urdf",
+    "sha256": "840161400574820178ffc168c8af6f21a76afed6b17574553504656142faa5b7",
+    "links": 47,
+    "roots": [
+      "base_link"
+    ],
+    "connected": true,
+    "mesh_files": 22,
+    "missing_meshes": [],
+    "movable_joints": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "z1_waist",
+      "z1_shoulder",
+      "z1_elbow",
+      "z1_wrist_angle",
+      "z1_forearm_roll",
+      "z1_wrist_rotate",
+      "z1_jointGripper"
+    ],
+    "policy_actions": 17,
+    "expected_policy_joints_in_urdf_order": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "z1_waist",
+      "z1_shoulder",
+      "z1_elbow",
+      "z1_wrist_angle",
+      "z1_forearm_roll"
+    ],
+    "held_joints_in_urdf_order": [
+      "z1_wrist_rotate",
+      "z1_jointGripper"
+    ],
+    "mount_parent": "base_link",
+    "mount_child": "link00",
+    "mount_origin": {
+      "xyz": "0.2 0. 0.225",
+      "rpy": "0. 0. 0."
+    },
+    "runtime_dof_order_verified": false
+  },
+  "policy": {
+    "observations": 2336,
+    "single_observation": 73,
+    "privileged_observations": 447,
+    "prediction": 12,
+    "actions_shape": [
+      2,
+      17
+    ],
+    "value_shape": [
+      2,
+      1
+    ],
+    "latent_shape": [
+      2,
+      12
+    ],
+    "state_roundtrip_sha256": "e46517441ac5c48ffb1a2d9394219ad4d34add3ed32493fb763962f649289c20",
+    "cpu_only": true,
+    "optimizer_updates": 0
+  },
+  "libraries": {
+    "/data/zyf/unifp/third_party/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so": [
+      "linux-vdso.so.1 (0x00007ffe5eb83000)",
+      "\t/usr/local/lib/libnss_cache.so (0x00007f5de2a00000)",
+      "\tlibcarb.so => /data/zyf/unifp/third_party/isaacgym/python/isaacgym/_bindings/linux-x86_64/libcarb.so (0x00007f5de2600000)",
+      "\tlibpython3.8.so.1.0 => /data/zyf/unifp/envs/unifp/lib/libpython3.8.so.1.0 (0x00007f5de22bc000)",
+      "\tlibstdc++.so.6 => /data/zyf/unifp/envs/unifp/lib/libstdc++.so.6 (0x00007f5de2007000)",
+      "\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f5de3210000)",
+      "\tlibgcc_s.so.1 => /data/zyf/unifp/envs/unifp/lib/libgcc_s.so.1 (0x00007f5de31e2000)",
+      "\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f5de1dde000)",
+      "\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f5de31dd000)",
+      "\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f5de2dfb000)",
+      "\tlibutil.so.1 => /lib/x86_64-linux-gnu/libutil.so.1 (0x00007f5de2df4000)",
+      "\t/lib64/ld-linux-x86-64.so.2 (0x00007f5de3318000)"
+    ],
+    "/data/zyf/unifp/support/blackwell/libvulkan_video2door_device_select.so": [
+      "linux-vdso.so.1 (0x00007fffa5f09000)",
+      "\t/usr/local/lib/libnss_cache.so (0x00007f6d9c400000)",
+      "\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f6d9c1d7000)",
+      "\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f6d9c8a8000)",
+      "\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f6d9c8a3000)",
+      "\t/lib64/ld-linux-x86-64.so.2 (0x00007f6d9c8d1000)"
+    ],
+    "/data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so": [
+      "linux-vdso.so.1 (0x00007ffed3726000)",
+      "\t/usr/local/lib/libnss_cache.so (0x00007fdd59800000)",
+      "\tlibc10_cuda.so => /data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/torch/lib/libc10_cuda.so (0x00007fdd59c24000)",
+      "\tlibcudart.so.12 => /data/zyf/unifp/envs/unifp/lib/libcudart.so.12 (0x00007fdd59400000)",
+      "\tlibcusparse.so.12 => /data/zyf/unifp/envs/unifp/lib/libcusparse.so.12 (0x00007fdd42000000)",
+      "\tlibcufft.so.11 => /data/zyf/unifp/envs/unifp/lib/libcufft.so.11 (0x00007fdd30e00000)",
+      "\tlibnvToolsExt.so.1 => /data/zyf/unifp/envs/unifp/lib/libnvToolsExt.so.1 (0x00007fdd30a00000)",
+      "\tlibcurand.so.10 => /data/zyf/unifp/envs/unifp/lib/libcurand.so.10 (0x00007fdd27e00000)",
+      "\tlibcublas.so.12 => /data/zyf/unifp/envs/unifp/lib/libcublas.so.12 (0x00007fdd20c00000)",
+      "\tlibcublasLt.so.12 => /data/zyf/unifp/envs/unifp/lib/libcublasLt.so.12 (0x00007fdcee800000)",
+      "\tlibcudnn.so.9 => /data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/nvidia/cudnn/lib/libcudnn.so.9 (0x00007fdcee400000)",
+      "\tlibc10.so => /data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/torch/lib/libc10.so (0x00007fdd59b43000)",
+      "\tlibtorch_cpu.so => /data/zyf/unifp/envs/unifp/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so (0x00007fdce6735000)",
+      "\tlibstdc++.so.6 => /data/zyf/unifp/envs/unifp/lib/libstdc++.so.6 (0x00007fdce6480000)",
+      "\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fdd59719000)",
+      "\tlibgcc_s.so.1 => /data/zyf/unifp/envs/unifp/lib/libgcc_s.so.1 (0x00007fdd59af8000)",
+      "\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fdce6257000)",
+      "\t/lib64/ld-linux-x86-64.so.2 (0x00007fdd62ebf000)",
+      "\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fdd59714000)",
+      "\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fdd5970f000)",
+      "\tlibrt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007fdd5970a000)",
+      "\tlibnvJitLink.so.12 => /data/zyf/unifp/envs/unifp/lib/libnvJitLink.so.12 (0x00007fdce076c000)",
+      "\tlibnuma.so.1 => /lib/x86_64-linux-gnu/libnuma.so.1 (0x00007fdd596fd000)",
+      "\tlibopenblas.so.0 => /data/zyf/unifp/envs/unifp/lib/libopenblas.so.0 (0x00007fdcde100000)",
+      "\tlibgomp.so.1 => /data/zyf/unifp/envs/unifp/lib/libgomp.so.1 (0x00007fdd593a5000)",
+      "\tlibgfortran.so.5 => /data/zyf/unifp/envs/unifp/lib/libgfortran.so.5 (0x00007fdcddd9e000)",
+      "\tlibquadmath.so.0 => /data/zyf/unifp/envs/unifp/lib/./libquadmath.so.0 (0x00007fdd5935c000)"
+    ]
+  },
+  "cuda_initialized": false,
+  "gym_imported": false,
+  "old_project_runtime_symlinks": [],
+  "force_curriculum_start_iteration": 8000,
+  "force_curriculum_note": "Environment gates force application at global_steps > force_start_step * 24; short runs do not establish force control.",
+  "gpu_checks_deferred": [
+    "Gym import/extension build",
+    "CUDA kernel execution",
+    "PhysX simulation",
+    "Vulkan rendering",
+    "runtime DOF order",
+    "training/checkpoint resume",
+    "force curriculum"
+  ]
+}

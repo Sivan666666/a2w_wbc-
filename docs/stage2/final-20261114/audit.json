@@ -1,0 +1,245 @@
+{
+  "status": "minimal GPU pipeline completed; paper force-control performance not reproduced",
+  "generated_at": "2026-11-14T21:21:18.806915+08:00",
+  "suite": "/data/zyf/unifp/runs/unifp-stage2-20261112",
+  "attempts": [
+    {
+      "stage": "train50",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50",
+      "head": "41ca1049f8be6a5a207a6aec969d4d587e823f80",
+      "gpu_uuid": "GPU-987012b5-7a9a-62cd-9b9e-4f9609a49dee",
+      "reason": "process_failed",
+      "exit_code": 1,
+      "wall_seconds": 77.047
+    },
+    {
+      "stage": "train50",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50-a2",
+      "head": "3ffb578e31068d55fabeaccab6ca9834172b054e",
+      "gpu_uuid": "GPU-987012b5-7a9a-62cd-9b9e-4f9609a49dee",
+      "reason": "process_failed",
+      "exit_code": 1,
+      "wall_seconds": 51.384
+    },
+    {
+      "stage": "train50",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50-a3",
+      "head": "3444dfdf474bd008c3bcc502e69e12aa4a078768",
+      "gpu_uuid": "GPU-987012b5-7a9a-62cd-9b9e-4f9609a49dee",
+      "reason": "foreign_gpu_process_detected",
+      "exit_code": -15,
+      "wall_seconds": 21.058
+    },
+    {
+      "stage": "train50",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50-a4",
+      "head": "57d1ee799533ea83cfe46d66f2e4ac62231d99ca",
+      "gpu_uuid": "GPU-c9b25165-aabc-b3ed-d0fc-fbbd2842b772",
+      "reason": "completed",
+      "exit_code": 0,
+      "wall_seconds": 87.368
+    },
+    {
+      "stage": "resume5",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-resume5-a4",
+      "head": "57d1ee799533ea83cfe46d66f2e4ac62231d99ca",
+      "gpu_uuid": "GPU-c9b25165-aabc-b3ed-d0fc-fbbd2842b772",
+      "reason": "completed",
+      "exit_code": 0,
+      "wall_seconds": 66.822
+    },
+    {
+      "stage": "record30",
+      "run": "/data/zyf/unifp/runs/unifp-stage2-20261112-record30-a4",
+      "head": "57d1ee799533ea83cfe46d66f2e4ac62231d99ca",
+      "gpu_uuid": "GPU-c9b25165-aabc-b3ed-d0fc-fbbd2842b772",
+      "reason": "completed",
+      "exit_code": 0,
+      "wall_seconds": 82.274
+    }
+  ],
+  "cumulative_process_wall_seconds": 385.953,
+  "budget_seconds": 1800,
+  "actual_ppo_updates": {
+    "from_scratch": 50,
+    "recovery_diagnostic": 5
+  },
+  "models": [
+    {
+      "stage": "train50",
+      "file": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50-a4/train/Nov14_21-12-09_unifp-stage2-20261112-train50-a4/model_50.pt",
+      "bytes": 24100044,
+      "sha256": "1244f603eca9c0f19a4b58a681772ee06e547ca0798d7e3ad83391c39d202610",
+      "iteration": 50,
+      "model_tensor_count": 31,
+      "model_parameter_elements": 2017199,
+      "all_model_tensors_finite": true,
+      "ppo_adam_state_entries": 25
+    },
+    {
+      "stage": "resume5",
+      "file": "/data/zyf/unifp/runs/unifp-stage2-20261112-resume5-a4/train/Nov14_21-13-41_unifp-stage2-20261112-resume5-a4/model_55.pt",
+      "bytes": 24100044,
+      "sha256": "9bbf4127cd63cd891c15e67ce7e606755fe28b23995f97202b2845655d98c831",
+      "iteration": 55,
+      "model_tensor_count": 31,
+      "model_parameter_elements": 2017199,
+      "all_model_tensors_finite": true,
+      "ppo_adam_state_entries": 25
+    }
+  ],
+  "states": {
+    "train50": {
+      "before": {
+        "iteration": 0,
+        "global_steps": 1,
+        "learning_rate_scalar": 0.001,
+        "ppo_optimizer_lr": 0.001,
+        "ppo_adam_state_entries": 0,
+        "estimator_adam_state_entries": 0
+      },
+      "after": {
+        "iteration": 50,
+        "global_steps": 1201,
+        "learning_rate_scalar": 1.0000000000000004e-05,
+        "ppo_optimizer_lr": 1.0000000000000004e-05,
+        "ppo_adam_state_entries": 25,
+        "estimator_adam_state_entries": 14
+      }
+    },
+    "resume5": {
+      "before": {
+        "iteration": 50,
+        "global_steps": 1,
+        "learning_rate_scalar": 0.001,
+        "ppo_optimizer_lr": 1.0000000000000004e-05,
+        "ppo_adam_state_entries": 25,
+        "estimator_adam_state_entries": 0
+      },
+      "after": {
+        "iteration": 55,
+        "global_steps": 121,
+        "learning_rate_scalar": 1e-05,
+        "ppo_optimizer_lr": 1e-05,
+        "ppo_adam_state_entries": 25,
+        "estimator_adam_state_entries": 14
+      }
+    }
+  },
+  "recording": {
+    "checkpoint": "/data/zyf/unifp/runs/unifp-stage2-20261112-train50-a4/train/Nov14_21-12-09_unifp-stage2-20261112-train50-a4/model_50.pt",
+    "checkpoint_sha256": "1244f603eca9c0f19a4b58a681772ee06e547ca0798d7e3ad83391c39d202610",
+    "seed": 1,
+    "video": "/data/zyf/unifp/runs/unifp-stage2-20261112-record30-a4/rollout.mp4",
+    "frames": 750,
+    "fps": 25,
+    "decoded_seconds": 30.0,
+    "closed_loop_steps": 1500,
+    "resets": 2,
+    "dof_names": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "z1_waist",
+      "z1_shoulder",
+      "z1_elbow",
+      "z1_wrist_angle",
+      "z1_forearm_roll",
+      "z1_wrist_rotate",
+      "z1_jointGripper"
+    ],
+    "policy_dof_names": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "z1_waist",
+      "z1_shoulder",
+      "z1_elbow",
+      "z1_wrist_angle",
+      "z1_forearm_roll"
+    ],
+    "action_dimensions": 17,
+    "force_curriculum_steps": 1501,
+    "limitations": "Short-trained baseline, not force-control performance validation; no human visual review yet."
+  },
+  "video": {
+    "file": "/data/zyf/unifp/runs/unifp-stage2-20261112-record30-a4/rollout.mp4",
+    "sha256": "93225d08d66bd367382b0134fd52a04708857a67e2a82bedfcca02fac858b80b",
+    "bytes": 77926243,
+    "decoded_frames": 750,
+    "decoded_seconds": 30.0,
+    "frame_clock_verified": true
+  },
+  "snapshots": [
+    {
+      "second": 2,
+      "file": "/data/zyf/unifp/reports/stage2/final-20261114/frame-02s.png",
+      "sha256": "667a79754ec32f3917674eb9c92bc3d880a2f82a7f6383d5e4f59c4570b40fc2"
+    },
+    {
+      "second": 15,
+      "file": "/data/zyf/unifp/reports/stage2/final-20261114/frame-15s.png",
+      "sha256": "ddc75219437fbe9257cb595c144d26500dad5675fc69b7443e9413bd5a81b18a"
+    },
+    {
+      "second": 29,
+      "file": "/data/zyf/unifp/reports/stage2/final-20261114/frame-29s.png",
+      "sha256": "171a5692dd73755abacb7588236689a6766bfa1987eba7031bcb660ba45a5fef"
+    }
+  ],
+  "source_checks": {
+    "legged_gym/b2_gym_learn/ppo_cse_pf/ppo.py": {
+      "sha256": "a3366f5d951a19c819ed26c5a171df89c3ff682d4a97d9c8c77585146e778e15",
+      "matches_upstream": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/actor_critic.py": {
+      "sha256": "e44cdb63f7e05bc82a469559d6a24f54596e1e4dfa9e784c4b12cce39b53c971",
+      "matches_upstream": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/on_policy_runner.py": {
+      "sha256": "d44a1835b0ec3db083cc825249a97f5f535781c4a2cff8c91faede2ee470e9c4",
+      "matches_upstream": true
+    },
+    "resources/robots/b2z1/b2z1.urdf": {
+      "sha256": "840161400574820178ffc168c8af6f21a76afed6b17574553504656142faa5b7",
+      "matches_upstream": true
+    }
+  },
+  "limits": [
+    "Force curriculum starts after 192000 control steps; training ended at 1201.",
+    "Resume loads weights and main Adam but does not restore estimator Adam, curriculum count or LR scalar.",
+    "Video includes 2 environment resets; this is not manipulation success evaluation.",
+    "Only sampled frames inspected separately; full video retained for review.",
+    "Shared GPU monitoring cannot establish zero impact on other jobs."
+  ],
+  "visual_review": {
+    "method": "Assistant inspection of three decoded RGB frames",
+    "seconds": [
+      2,
+      15,
+      29
+    ],
+    "robot_full_body_and_arm_visible": true,
+    "valid_rgb_scene": true,
+    "pose_changes_between_samples": true,
+    "limits": "No full-video behavioral certification; the arm mounting appearance needs geometric review before quantitative evaluation."
+  }
+}

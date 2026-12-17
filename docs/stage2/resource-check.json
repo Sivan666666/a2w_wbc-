@@ -1,0 +1,67 @@
+{
+  "time": "2026-11-11T17:29:25.856466+08:00",
+  "suite_command": "python3 bootstrap/smoke.py --run-id unifp-stage2-20261111 --gpu auto",
+  "exit_code": 2,
+  "reason": "No GPU satisfies shared-server idle criteria",
+  "gpu_started": false,
+  "gpu_budget_used_seconds": 0,
+  "suite_directory_created": false,
+  "gpus": [
+    {
+      "uuid": "GPU-987012b5-7a9a-62cd-9b9e-4f9609a49dee",
+      "memory_mib": 34027,
+      "utilization": 94,
+      "time": 1794389362.8969398,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-c9b25165-aabc-b3ed-d0fc-fbbd2842b772",
+      "memory_mib": 23246,
+      "utilization": 43,
+      "time": 1794389363.2592444,
+      "compute_process_count": 9
+    },
+    {
+      "uuid": "GPU-2c8bfc35-6335-164d-bba2-5c97c3d9cfd0",
+      "memory_mib": 1352,
+      "utilization": 0,
+      "time": 1794389363.6155672,
+      "compute_process_count": 7
+    },
+    {
+      "uuid": "GPU-8890ad9b-9281-3a73-b2f2-4e262fc13294",
+      "memory_mib": 30683,
+      "utilization": 83,
+      "time": 1794389364.0090966,
+      "compute_process_count": 11
+    },
+    {
+      "uuid": "GPU-bc468f98-21a3-4dc8-7b54-a7d907047dc6",
+      "memory_mib": 23619,
+      "utilization": 89,
+      "time": 1794389364.5002549,
+      "compute_process_count": 9
+    },
+    {
+      "uuid": "GPU-1f98f03d-d8d6-01a4-657c-d9d6e7b3e34f",
+      "memory_mib": 32115,
+      "utilization": 82,
+      "time": 1794389364.864816,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-1a7cb00e-c467-0a55-749b-b9abfd411a6b",
+      "memory_mib": 23552,
+      "utilization": 87,
+      "time": 1794389365.3316052,
+      "compute_process_count": 9
+    },
+    {
+      "uuid": "GPU-0190d3b0-b045-dbb7-9298-86438e2e2ce6",
+      "memory_mib": 28756,
+      "utilization": 99,
+      "time": 1794389365.856417,
+      "compute_process_count": 11
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "dry-run",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "occupied",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "locked",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "success",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "timeout",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "conflict",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    },
+    {
+      "case": "signal",
+      "passed": true,
+      "real_gpu_queries": 0,
+      "real_gpu_processes": 0
+    }
+  ],
+  "gpu_access": false,
+  "method": "Mocked NVIDIA inventory; real CPU sleep children for lifetime/termination checks"
+}

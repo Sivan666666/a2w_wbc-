@@ -1,0 +1,70 @@
+{
+  "time": "2026-11-12T14:12:40.130383+08:00",
+  "gpus": [
+    {
+      "uuid": "GPU-987012b5-7a9a-62cd-9b9e-4f9609a49dee",
+      "memory_mib": 54780,
+      "utilization": 62,
+      "time": 1794463957.3706048,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-c9b25165-aabc-b3ed-d0fc-fbbd2842b772",
+      "memory_mib": 36345,
+      "utilization": 38,
+      "time": 1794463957.84045,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-2c8bfc35-6335-164d-bba2-5c97c3d9cfd0",
+      "memory_mib": 36986,
+      "utilization": 43,
+      "time": 1794463958.3095856,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-8890ad9b-9281-3a73-b2f2-4e262fc13294",
+      "memory_mib": 36778,
+      "utilization": 25,
+      "time": 1794463958.7703397,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-bc468f98-21a3-4dc8-7b54-a7d907047dc6",
+      "memory_mib": 39220,
+      "utilization": 32,
+      "time": 1794463959.1019175,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-1f98f03d-d8d6-01a4-657c-d9d6e7b3e34f",
+      "memory_mib": 36596,
+      "utilization": 100,
+      "time": 1794463959.436353,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-1a7cb00e-c467-0a55-749b-b9abfd411a6b",
+      "memory_mib": 39447,
+      "utilization": 99,
+      "time": 1794463959.764831,
+      "compute_process_count": 10
+    },
+    {
+      "uuid": "GPU-0190d3b0-b045-dbb7-9298-86438e2e2ce6",
+      "memory_mib": 38653,
+      "utilization": 100,
+      "time": 1794463960.1303256,
+      "compute_process_count": 10
+    }
+  ],
+  "disk": "Filesystem                   Size  Used Avail Use% Mounted on\n/dev/mapper/vg_data-lv_data  7.0T  7.0T   25G 100% /data\n",
+  "gpu_started": false,
+  "gpu_budget_used_seconds": 0,
+  "automation": {
+    "id": "unifp-gpu",
+    "interval_minutes": 30,
+    "status": "ACTIVE"
+  },
+  "reason": "All eight GPUs have compute applications; no eligible GPU"
+}

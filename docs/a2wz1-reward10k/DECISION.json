@@ -1,0 +1,8 @@
+{
+  "based_on_completed_evidence": true,
+  "adoption_recommendation": "NOT_RECOMMENDED",
+  "scope_complete": true,
+  "reason": "Modest velocity/turn/stop improvements coexist with lower/asymmetric stance, worse EE position/orientation, smoothness, long low-load/lift intervals and force-condition falls. No minimum-improvement gate was imposed.",
+  "independent_review": "pending user transfer",
+  "additional_training_or_evaluation": false
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "file": "argcomplete-3.7.0-py3-none-any.whl",
+    "sha256": "d8f0f22d2a8a7caa383be1e22b6caf1ecaf0ebd10d8f83cc125e36540c95830c",
+    "bytes": 42575,
+    "metadata": [
+      "Name: argcomplete",
+      "Version: 3.7.0",
+      "Requires-Python: >=3.8",
+      "Requires-Dist: coverage; extra == 'test'",
+      "Requires-Dist: mypy; extra == 'test'",
+      "Requires-Dist: pexpect; extra == 'test'",
+      "Requires-Dist: ruff; extra == 'test'",
+      "Requires-Dist: wheel; extra == 'test'"
+    ]
+  },
+  {
+    "file": "argparse-1.4.0-py2.py3-none-any.whl",
+    "sha256": "c31647edb69fd3d465a847ea3157d37bed1f95f19760b11a47aa91c04b666314",
+    "bytes": 23000,
+    "metadata": [
+      "Name: argparse",
+      "Version: 1.4.0"
+    ]
+  },
+  {
+    "file": "conda_pack-0.8.1-py2.py3-none-any.whl",
+    "sha256": "4ac43dbb5b5a1ee6f10df27f83fd227bfdd8a99cb2acbe6d05f1e5a0a681d307",
+    "bytes": 34228,
+    "metadata": [
+      "Name: conda-pack",
+      "Version: 0.8.1",
+      "Requires-Python: >=3.8",
+      "Requires-Dist: setuptools"
+    ]
+  },
+  {
+    "file": "expandvars-1.1.2-py3-none-any.whl",
+    "sha256": "d1652fe4e61914f5b88ada93aaedb396446f55ae4621de45c8cb9f66e5712526",
+    "bytes": 7526,
+    "metadata": [
+      "Name: expandvars",
+      "Version: 1.1.2",
+      "Requires-Python: >=3.6.2",
+      "Requires-Dist: black; extra == 'tests'",
+      "Requires-Dist: pytest; extra == 'tests'",
+      "Requires-Dist: pytest-cov; extra == 'tests'",
+      "Requires-Dist: tox; extra == 'tests'"
+    ]
+  },
+  {
+    "file": "params_proto-2.13.2-py3-none-any.whl",
+    "sha256": "3e2f221e7660ae741c8fc1cf6d589618b10458791892a94b79a70137a32fe102",
+    "bytes": 22265,
+    "metadata": [
+      "Name: params_proto",
+      "Version: 2.13.2",
+      "Requires-Dist: waterbear >=2.6.8",
+      "Requires-Dist: argparse",
+      "Requires-Dist: argcomplete",
+      "Requires-Dist: expandvars",
+      "Requires-Dist: termcolor"
+    ]
+  },
+  {
+    "file": "setuptools-75.3.4-py3-none-any.whl",
+    "sha256": "2dd50a7f42dddfa1d02a36f275dbe716f38ed250224f609d35fb60a09593d93e",
+    "bytes": 1251633,
+    "metadata": [
+      "Name: setuptools",
+      "Version: 75.3.4",
+      "Requires-Python: >=3.8",
+      "Requires-Dist: pytest-checkdocs >=2.4 ; extra == 'check'",
+      "Requires-Dist: pytest-ruff >=0.2.1 ; (sys_platform != \"cygwin\") and extra == 'check'",
+      "Requires-Dist: ruff >=0.5.2 ; (sys_platform != \"cygwin\") and extra == 'check'",
+      "Requires-Dist: packaging >=24 ; extra == 'core'",
+      "Requires-Dist: more-itertools >=8.8 ; extra == 'core'",
+      "Requires-Dist: jaraco.text >=3.7 ; extra == 'core'",
+      "Requires-Dist: wheel >=0.43.0 ; extra == 'core'",
+      "Requires-Dist: platformdirs >=4.2.2 ; extra == 'core'",
+      "Requires-Dist: jaraco.collections ; extra == 'core'",
+      "Requires-Dist: jaraco.functools ; extra == 'core'",
+      "Requires-Dist: packaging ; extra == 'core'",
+      "Requires-Dist: more-itertools ; extra == 'core'",
+      "Requires-Dist: importlib-metadata >=6 ; (python_version < \"3.10\") and extra == 'core'",
+      "Requires-Dist: tomli >=2.0.1 ; (python_version < \"3.11\") and extra == 'core'",
+      "Requires-Dist: importlib-resources >=5.10.2 ; (python_version < \"3.9\") and extra == 'core'",
+      "Requires-Dist: pytest-cov ; extra == 'cover'",
+      "Requires-Dist: sphinx >=3.5 ; extra == 'doc'",
+      "Requires-Dist: jaraco.packaging >=9.3 ; extra == 'doc'",
+      "Requires-Dist: rst.linker >=1.9 ; extra == 'doc'",
+      "Requires-Dist: furo ; extra == 'doc'",
+      "Requires-Dist: sphinx-lint ; extra == 'doc'",
+      "Requires-Dist: jaraco.tidelift >=1.4 ; extra == 'doc'",
+      "Requires-Dist: pygments-github-lexers ==0.0.5 ; extra == 'doc'",
+      "Requires-Dist: sphinx-favicon ; extra == 'doc'",
+      "Requires-Dist: sphinx-inline-tabs ; extra == 'doc'",
+      "Requires-Dist: sphinx-reredirects ; extra == 'doc'",
+      "Requires-Dist: sphinxcontrib-towncrier ; extra == 'doc'",
+      "Requires-Dist: sphinx-notfound-page <2,>=1 ; extra == 'doc'",
+      "Requires-Dist: pyproject-hooks !=1.1 ; extra == 'doc'",
+      "Requires-Dist: towncrier <24.7 ; extra == 'doc'",
+      "Requires-Dist: pytest-enabler >=2.2 ; extra == 'enabler'",
+      "Requires-Dist: pytest !=8.1.*,>=6 ; extra == 'test'",
+      "Requires-Dist: virtualenv >=13.0.0 ; extra == 'test'",
+      "Requires-Dist: wheel >=0.44.0 ; extra == 'test'",
+      "Requires-Dist: pip >=19.1 ; extra == 'test'",
+      "Requires-Dist: packaging >=23.2 ; extra == 'test'",
+      "Requires-Dist: jaraco.envs >=2.2 ; extra == 'test'",
+      "Requires-Dist: pytest-xdist >=3 ; extra == 'test'",
+      "Requires-Dist: jaraco.path >=3.2.0 ; extra == 'test'",
+      "Requires-Dist: build[virtualenv] >=1.0.3 ; extra == 'test'",
+      "Requires-Dist: filelock >=3.4.0 ; extra == 'test'",
+      "Requires-Dist: ini2toml[lite] >=0.14 ; extra == 'test'",
+      "Requires-Dist: tomli-w >=1.0.0 ; extra == 'test'",
+      "Requires-Dist: pytest-timeout ; extra == 'test'",
+      "Requires-Dist: pytest-home >=0.5 ; extra == 'test'",
+      "Requires-Dist: pytest-subprocess ; extra == 'test'",
+      "Requires-Dist: pyproject-hooks !=1.1 ; extra == 'test'",
+      "Requires-Dist: jaraco.test >=5.5 ; extra == 'test'",
+      "Requires-Dist: ruff <=0.7.1 ; extra == 'test'",
+      "Requires-Dist: jaraco.develop >=7.21 ; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == 'test'",
+      "Requires-Dist: pytest-perf ; (sys_platform != \"cygwin\") and extra == 'test'",
+      "Requires-Dist: pytest-mypy ; extra == 'type'",
+      "Requires-Dist: mypy ==1.12.* ; extra == 'type'",
+      "Requires-Dist: importlib-metadata >=7.0.2 ; (python_version < \"3.10\") and extra == 'type'",
+      "Requires-Dist: jaraco.develop >=7.21 ; (sys_platform != \"cygwin\") and extra == 'type'"
+    ]
+  },
+  {
+    "file": "termcolor-2.4.0-py3-none-any.whl",
+    "sha256": "9297c0df9c99445c2412e832e882a7884038a25617c60cea2ad69488d4040d63",
+    "bytes": 7719,
+    "metadata": [
+      "Name: termcolor",
+      "Version: 2.4.0",
+      "Requires-Python: >=3.8",
+      "Requires-Dist: pytest; extra == 'tests'",
+      "Requires-Dist: pytest-cov; extra == 'tests'"
+    ]
+  },
+  {
+    "file": "waterbear-2.6.8-py3-none-any.whl",
+    "sha256": "e7c42bae01f4287eedde5bb71ab4671e93ca10edf3ebfba09a432ac4bace3f59",
+    "bytes": 9791,
+    "metadata": [
+      "Name: waterbear",
+      "Version: 2.6.8"
+    ]
+  },
+  {
+    "file": "patchelf-0.17.2.4-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl",
+    "sha256": "d9b35ebfada70c02679ad036407d9724ffe1255122ba4ac5e4be5868618a5689",
+    "bytes": 482846,
+    "metadata": [
+      "Name: patchelf",
+      "Version: 0.17.2.4",
+      "Requires-Python: >=3.7",
+      "Requires-Dist: importlib_metadata>=2.0; extra == \"test\"",
+      "Requires-Dist: pytest>=6.0; extra == \"test\""
+    ]
+  }
+]

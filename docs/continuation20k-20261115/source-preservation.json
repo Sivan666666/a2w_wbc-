@@ -1,0 +1,62 @@
+{
+  "base": "89d8f921cb96f757dead08324c50663507b3b5ad",
+  "execution": "a407e1b7d946d2c158fdb2770df48ed0f66719e0",
+  "files": {
+    "legged_gym/envs/b2/b2z1_pos_force_config.py": {
+      "base_sha256": "9b1b7fef2f99eab56f86a0c580c5dd490f0aac2b5f8647ba76c9b25a484afd15",
+      "execution_sha256": "9b1b7fef2f99eab56f86a0c580c5dd490f0aac2b5f8647ba76c9b25a484afd15",
+      "identical": true
+    },
+    "legged_gym/envs/b2/legged_robot_b2z1_pos_force.py": {
+      "base_sha256": "8faf542e8eefa6373abbd1679d4072a7fa8f9666f18e29371cb7bb091a438f99",
+      "execution_sha256": "8faf542e8eefa6373abbd1679d4072a7fa8f9666f18e29371cb7bb091a438f99",
+      "identical": true
+    },
+    "legged_gym/envs/base/legged_robot_config.py": {
+      "base_sha256": "e75e7d3889ecda02cdc28b18c92b0531ddedb823fc853b9bc342657f25e85b9c",
+      "execution_sha256": "e75e7d3889ecda02cdc28b18c92b0531ddedb823fc853b9bc342657f25e85b9c",
+      "identical": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/ppo.py": {
+      "base_sha256": "a3366f5d951a19c819ed26c5a171df89c3ff682d4a97d9c8c77585146e778e15",
+      "execution_sha256": "a3366f5d951a19c819ed26c5a171df89c3ff682d4a97d9c8c77585146e778e15",
+      "identical": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/actor_critic.py": {
+      "base_sha256": "e44cdb63f7e05bc82a469559d6a24f54596e1e4dfa9e784c4b12cce39b53c971",
+      "execution_sha256": "e44cdb63f7e05bc82a469559d6a24f54596e1e4dfa9e784c4b12cce39b53c971",
+      "identical": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/on_policy_runner.py": {
+      "base_sha256": "133e1e8fe3d8b556b0c80ff376c006cddff3b4206280f136a524022580d41042",
+      "execution_sha256": "133e1e8fe3d8b556b0c80ff376c006cddff3b4206280f136a524022580d41042",
+      "identical": true
+    },
+    "legged_gym/b2_gym_learn/ppo_cse_pf/rollout_storage.py": {
+      "base_sha256": "ca7618b01150de14424201b2a61e50d42402f61f6771ab409d545f9cd90ae399",
+      "execution_sha256": "ca7618b01150de14424201b2a61e50d42402f61f6771ab409d545f9cd90ae399",
+      "identical": true
+    },
+    "resources/robots/b2z1/b2z1.urdf": {
+      "base_sha256": "840161400574820178ffc168c8af6f21a76afed6b17574553504656142faa5b7",
+      "execution_sha256": "840161400574820178ffc168c8af6f21a76afed6b17574553504656142faa5b7",
+      "identical": true
+    },
+    "bootstrap/eval_metrics.py": {
+      "base_sha256": "3dc6291e8d8a43edf76e9bf7ff6a67abdffb53a970b9adf5c6f2db6a07963fbc",
+      "execution_sha256": "3dc6291e8d8a43edf76e9bf7ff6a67abdffb53a970b9adf5c6f2db6a07963fbc",
+      "identical": true
+    }
+  },
+  "changed_paths": [
+    "bootstrap/baseline_audit.py",
+    "bootstrap/continuation20k_resources.py",
+    "bootstrap/evaluate.py",
+    "bootstrap/freeze_continuation20k.py",
+    "bootstrap/plot_continuation20k.py",
+    "bootstrap/run_continuation20k.py",
+    "bootstrap/summarize_continuation20k.py",
+    "bootstrap/verify_continuation20k.py",
+    "docs/continuation20k-20261115/TASK.md"
+  ]
+}

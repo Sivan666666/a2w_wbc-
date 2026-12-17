@@ -1,0 +1,9 @@
+{
+  "commit": "e7b0ed84ce79ff4b875227f5066f8db890ab8769",
+  "repository": "https://github.com/Sivan666666/a2w_wbc-",
+  "read_only_archive": "/data/zyf/unifp/reviews/a2wz1-xytracking10k-independent-20261123 and a2wz1-roll-recipe10k-independent-20261123",
+  "files": {
+    "actuators.py": "2c2b0b8d3673346a343c551a84bde741decd33165e7b13080da0054632642296",
+    "wbc_env_cfg.py": "b49dbf2839cbe9d8acc2d90d3622732a7697c069f9f579129d1981a3168cf229"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "commit": "e7b0ed84ce79ff4b875227f5066f8db890ab8769",
+  "files": {
+    "LICENSE-WHEELV2": {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/LICENSE",
+      "sha256": "23e2301250e57ee3d2cdd4535768fd00ca37cf3f5c43fc4ea2482c8665b7559d"
+    },
+    "external-5-wbc_env_cfg.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/b2_z1/wbc_env_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/b2_z1/wbc_env_cfg.py",
+      "sha256": "e488a69260940f74ab2f3af1dcb1d331819c03748657c4bc6b55e45704dfe258"
+    },
+    "external-2-wbc_env_cfg.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1_wheel_v2_precision/wbc_env_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1_wheel_v2_precision/wbc_env_cfg.py",
+      "sha256": "875ae094bd9a2defe8e7bff5cfaaa94a5fe6c7611f43625772a93308422778f8"
+    },
+    "mdp-rewards.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/mdp/rewards.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/mdp/rewards.py",
+      "sha256": "d48f23ed9a571d3b23fc24399e4933136e0bd14f07c56761a6dd59b796f091db"
+    },
+    "external-4-leggedmanip_lab_env_cfg.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/leggedmanip_lab_env_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/leggedmanip_lab_env_cfg.py",
+      "sha256": "dd73ab305ad875fc5a9c83f3b60dd93c89e994e739481f9a2a222695f9e851e7"
+    },
+    "external-3-a2w_z1_articulation_cfg.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/assets/a2w_z1/a2w_z1_articulation_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/assets/a2w_z1/a2w_z1_articulation_cfg.py",
+      "sha256": "2c2b0b8d3673346a343c551a84bde741decd33165e7b13080da0054632642296"
+    },
+    "external-1-wbc_env_cfg.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1_wheel_v2/wbc_env_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1_wheel_v2/wbc_env_cfg.py",
+      "sha256": "b49dbf2839cbe9d8acc2d90d3622732a7697c069f9f579129d1981a3168cf229"
+    },
+    "a2w-wbc.py": {
+      "path": "deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1/wbc_env_cfg.py",
+      "url": "https://raw.githubusercontent.com/Sivan666666/a2w_wbc-/e7b0ed84ce79ff4b875227f5066f8db890ab8769/deployment/ppo10k/training_reference/source/LeggedManip_Lab/LeggedManip_Lab/tasks/manager_based/leggedmanip_lab/config/a2w_z1/wbc_env_cfg.py",
+      "sha256": "d9eb47a235e698a666e7d01f0c082796e30df46c3ba3acf3077b02e509da3f56"
+    }
+  }
+}

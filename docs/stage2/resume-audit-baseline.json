@@ -1,0 +1,70 @@
+{
+  "method": "Actual OnPolicyRunner.learn/save/load; mocked CPU environment and algorithm updates",
+  "head": "63e257dcde7664b1bf203ec0f2a277ef86e1f6d1",
+  "runner_sha256": "d44a1835b0ec3db083cc825249a97f5f535781c4a2cff8c91faede2ee470e9c4",
+  "initial_fixture_global_steps": 191976,
+  "snapshots": [
+    {
+      "filename": "model_0.pt",
+      "completed_fixture_updates": 1,
+      "saved_iteration": 0,
+      "global_steps_at_save": 192000,
+      "saved_keys": [
+        "infos",
+        "iter",
+        "model_state_dict",
+        "optimizer_state_dict"
+      ]
+    },
+    {
+      "filename": "model_1.pt",
+      "completed_fixture_updates": 2,
+      "saved_iteration": 0,
+      "global_steps_at_save": 192024,
+      "saved_keys": [
+        "infos",
+        "iter",
+        "model_state_dict",
+        "optimizer_state_dict"
+      ]
+    },
+    {
+      "filename": "model_2.pt",
+      "completed_fixture_updates": 2,
+      "saved_iteration": 2,
+      "global_steps_at_save": 192024,
+      "saved_keys": [
+        "infos",
+        "iter",
+        "model_state_dict",
+        "optimizer_state_dict"
+      ]
+    }
+  ],
+  "restore": {
+    "network_equal": true,
+    "iteration_expected": 2,
+    "iteration_restored": 2,
+    "global_steps_expected": 192024,
+    "global_steps_restored": 0,
+    "ppo_adam_state_entries_expected": 2,
+    "ppo_adam_state_entries_restored": 2,
+    "estimator_adam_state_entries_expected": 2,
+    "estimator_adam_state_entries_restored": 0,
+    "learning_rate_scalar_expected": 0.0005,
+    "learning_rate_scalar_restored": 0.001,
+    "ppo_optimizer_lr_restored": 0.0005,
+    "force_gate_at_saved_count": true,
+    "force_gate_at_restored_count": false
+  },
+  "findings": {
+    "periodic_iteration_lags_completed_updates": true,
+    "environment_global_steps_not_restored": true,
+    "estimator_adam_not_restored": true,
+    "adaptive_learning_rate_scalar_not_restored": true
+  },
+  "gpu_initialized": false,
+  "gym_imported": false,
+  "actual_ppo_updates": 0,
+  "limits": "Fixture counter test only; no simulator/RNG/physical-state continuation tested."
+}
