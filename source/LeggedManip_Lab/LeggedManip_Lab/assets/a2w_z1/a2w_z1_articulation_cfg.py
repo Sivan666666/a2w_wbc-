@@ -1,23 +1,35 @@
 """A2W+Z1 full dynamic body, adapted from the user's door URDF (not float-IK split)."""
 from pathlib import Path
+import xml.etree.ElementTree as ET
 import isaaclab.sim as sim_utils
 from isaaclab.assets import ArticulationCfg
 from isaaclab.actuators import DelayedPDActuatorCfg
 
 ASSET_DIR = Path(__file__).resolve().parent
+URDF_PATH = ASSET_DIR / "a2wz1_wbc.urdf"
 LEGS = [f"{leg}_{joint}_joint" for leg in ("FR", "FL", "RR", "RL") for joint in ("hip", "thigh", "calf")]
 ARM = [f"joint{i}" for i in range(1, 7)]
 WHEELS = [f"{leg}_wheel_joint" for leg in ("FR", "FL", "RR", "RL")]
 POSITION_JOINTS = LEGS + ARM
 ACTIVE_JOINTS = POSITION_JOINTS + WHEELS
 
+# Use the same Z1 limits for the imported articulation, its PD targets and its motors.
+_urdf = ET.parse(URDF_PATH).getroot()
+_arm_limits = {name: _urdf.find(f"./joint[@name='{name}']/limit") for name in ARM}
+ARM_POSITION_LIMITS_RAD = {
+    name: (float(limit.attrib["lower"]), float(limit.attrib["upper"]))
+    for name, limit in _arm_limits.items()
+}
+ARM_EFFORT_LIMITS_NM = {
+    name: float(limit.attrib["effort"]) for name, limit in _arm_limits.items()
+}
+
 A2W_Z1_CFG = ArticulationCfg(
     spawn=sim_utils.UrdfFileCfg(
-        asset_path=str(ASSET_DIR / "a2wz1_wbc.urdf"),
-        # No camera brackets; arm hard limits match the verified Z1 SDK model.
-        # Separate cache prevents reusing a USD with the historical wider limits.
-        usd_dir=str(ASSET_DIR / "usd_no_camera_mounts_sdk_limits"),
-        usd_file_name="a2wz1_wbc_no_camera_mounts_sdk_limits.usd",
+        asset_path=str(URDF_PATH),
+        # Use a fresh USD cache for the official Z1 URDF limits.
+        usd_dir=str(ASSET_DIR / "usd_z1_urdf_limits"),
+        usd_file_name="a2wz1_wbc_z1_urdf_limits.usd",
         fix_base=False, merge_fixed_joints=False, make_instanceable=True,
         joint_drive=sim_utils.UrdfConverterCfg.JointDriveCfg(
             gains=sim_utils.UrdfConverterCfg.JointDriveCfg.PDGainsCfg(stiffness=0.0, damping=0.0)),
@@ -43,7 +55,7 @@ A2W_Z1_CFG = ArticulationCfg(
         "arm": DelayedPDActuatorCfg(joint_names_expr=["joint[1-6]"],
             stiffness={"joint1":50., "joint2":50., "joint3":80., "joint4":30., "joint5":30., "joint6":20.},
             damping={"joint1":3., "joint2":2., "joint3":3., "joint4":3., "joint5":2.5, "joint6":1.},
-            effort_limit={"joint[13456]":30., "joint2":60.}, effort_limit_sim={"joint[13456]":30., "joint2":60.},
+            effort_limit=ARM_EFFORT_LIMITS_NM.copy(), effort_limit_sim=ARM_EFFORT_LIMITS_NM.copy(),
             velocity_limit_sim=10., armature=.01, min_delay=0, max_delay=4),
     },
 )

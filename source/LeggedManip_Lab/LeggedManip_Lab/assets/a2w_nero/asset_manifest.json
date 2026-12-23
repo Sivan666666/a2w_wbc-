@@ -1,0 +1,99 @@
+{
+  "product": "https://www.agilex.ai/product/69314a20866efa631c9812fa",
+  "angle_deg": [
+    [
+      -157,
+      157
+    ],
+    [
+      -102,
+      102
+    ],
+    [
+      -160,
+      160
+    ],
+    [
+      -60,
+      125
+    ],
+    [
+      -160,
+      160
+    ],
+    [
+      -44,
+      57
+    ],
+    [
+      -97,
+      97
+    ]
+  ],
+  "speed_deg_s": [
+    180,
+    180,
+    180,
+    225,
+    225,
+    225,
+    225
+  ],
+  "step": "a2w轮足带拓展坞底座装配体(1).STEP",
+  "step_sha256": "46145977c6113badda6d64eef001e17e7b45b524168dc9912ea524d20e31bc06",
+  "bracket_solid_zero_based": 46,
+  "assumed_density_kg_m3": 2700.0,
+  "mount_mass_kg": 1.5355601025718664,
+  "mount_xyz_m": [
+    0.0889366,
+    -0.00010453,
+    0.15463137
+  ],
+  "mount_yaw_deg": 180,
+  "source_sha256": {
+    "a2wz1_wbc.urdf": "18b7816314a54ced67b870e589da3735357ba1297097c34cca4b9b3a4de8c1f8",
+    "nero_description.urdf": "40a01570071775a1c76acc4aa047f3db8d0c2e9daa7b1cabd750c62a90975477",
+    "nero_with_flange_description.xacro": "9029e40c95ccc29474bc16a487908313259b49df4d257eb07aab4dd020af480e",
+    "nero_with_gripper_description.xacro": "f9593d1abed73b6d9566427cb0a2e70d24d907bfacc8407f9be980a7cf806af4"
+  },
+  "gripper": "AGX PiPER closed, fixed fingers",
+  "tcp_gripper_z_m": 0.107,
+  "tcp_gripper_rpy_rad": [
+    -3.141592653589793,
+    -1.5707963267948966,
+    0.0
+  ],
+  "sha256": "483a0c749f25f0cdaafdd27518430b6757b30eb010d9e1ea8abbfab8168df962",
+  "mesh_sha256": {
+    "agx_base_link.stl": "540462fb56e52091daa3cd1ad3acc3c19a43f120b2f11bae5a69b32b08c738b6",
+    "agx_flange.stl": "1ae6d1c5af001582a3328564839e8eb5f2acec02e7e2b19e65fc3c43f8a9c95a",
+    "agx_gripper_base.stl": "0b839dc0bcb7d94e3422c74f6396b54a0441ba4836448ab5586e7f372d1bdbf3",
+    "agx_gripper_link1.stl": "475a7d8db056524d7659fadf5a2c307d62791047b6214d733dfc7846ed1c613d",
+    "agx_gripper_link2.stl": "3f88d534a85e28a33ef7d2061adacbd1d25214aa9325f9e464aad0f9e4b74606",
+    "agx_link1.stl": "0e38bf33ce41f04d7e70e471768c00fa144ba4016a878b9a6d8303c319736e09",
+    "agx_link2.stl": "fc9eb85db9fbd351c9f6e119f5fed33c6f0dd3bc3b11698a0f96aaeb2d36c721",
+    "agx_link3.stl": "44c70f731ad5067d608ebebc9e59f3c231988f992dfac6cb01ee7a6bb4b053f1",
+    "agx_link4.stl": "47242e9b5d8b06c912261756f24dddb1e7f54ac6e718232a25889115298b966d",
+    "agx_link5.stl": "dc497f5a9bab2d0d314250134d4ec86617abea7205d122db41b765acdb86ae7e",
+    "agx_link6.stl": "66417d30596e33c890f4f141781023bd3ea15709a502e7f59b30f6676f556022",
+    "agx_link7.stl": "70a2f415358f9e46088673c92bfe78ca5b1072dd73b7ea24464ba3ebb4c3e647",
+    "base_link.STL": "8d63bf204cc935a7df7415d31bfb953f3ded653899b6b27bbf0268fc363e5904",
+    "left_front_Link1.STL": "386cc25336de29f5d397424dc807abdc3551935dfe006ee66f5c2d44cee95155",
+    "left_front_Link2.STL": "2106e36d6cb839b944707793d7be01c4a37181333797aa60fc00a4e45dc3a148",
+    "left_front_Link3.STL": "9276364ec24cdf3568fb8787d81c2d95a19ba82c6301a92efaf82e839c1bd085",
+    "left_front_Link4.STL": "6abc80dd41edf4619bffd75f7b1a3cf459b0589d69abac3143a8efbe574d94b1",
+    "left_hind_Link1.STL": "d4b121e9382c7735ab60d32dda444ca48f278cea74b21ec94ac54a8032c75ce0",
+    "left_hind_Link2.STL": "d62c468ae60f5f17daa39d8ed104bdd7b6b0cec460dfe5712db2a041f14e1a3f",
+    "left_hind_Link3.STL": "0671d6b86dbfc8eed347d67d62b041233c4b2afdb6570d58bac893d29e25156a",
+    "left_hind_Link4.STL": "2f278bc78586433c8191c1837f6ce305a128f017b4e194a30ba66a002786b4a6",
+    "nero_mount.stl": "11b037f3ba06f459d5770928f4049ef9d84b788be3a15b7f0fca860c889ecbf0",
+    "right_front_Link1.STL": "d4c46b9ea026db0514f32ac6a86e0f95f9672368e1a052df81a98b01843a6ce6",
+    "right_front_Link2.STL": "4b504023f3165e0a3eacce11037cad882a2adb971add5b1aace49bc6e5141240",
+    "right_front_Link3.STL": "2a0d4449cbd0a9237ada5af483bed1b831410c4a4abb643d3c9a7d75d22c7c53",
+    "right_front_Link4.STL": "6bdeec8950ccb28f0d6471a6bcdea7ca7541a0ba33b44818835245986f10cc1e",
+    "right_hind_Link1.STL": "cc9c733858fcd8dc0347329e3187c060b20ab5f7b34ddc61cf16c5d1b1d842a1",
+    "right_hind_Link2.STL": "21a3bbfa7edb7116d34be42fed84d0bfbf4ef95f000c5a8c243398046d891889",
+    "right_hind_Link3.STL": "b8a0273a2e4d95323c509b7200c96a38dfa24e4af20bce98a9d0f5ad3b712767",
+    "right_hind_Link4.STL": "c40826036899df777a32f7e089d762c052d399dc2e7122903d57cf8649428a47"
+  }
+}

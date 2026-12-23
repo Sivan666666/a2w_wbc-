@@ -14,7 +14,8 @@ class ForceCommand(CommandTerm):
         super().__init__(cfg,env)
         self.robot=env.scene['robot'];self.ee=self.robot.find_bodies('end_effector')[0][0]
         self.link=self.robot.find_bodies('link0')[0][0]
-        self.state=ForceState(self.num_envs,self.device,ForceConfig(**cfg.force_options))
+        self.state=ForceState(self.num_envs,self.device,ForceConfig(**cfg.force_options),
+                              position_disturbance=cfg.position_disturbance)
         self.metrics['force_error_N']=torch.zeros(self.num_envs,device=self.device)
         self.override=None
 
@@ -33,7 +34,10 @@ class ForceCommand(CommandTerm):
     def _update_command(self):
         self.state.advance(self._env.step_dt)
         if self.override is not None:
-            self.state.mode[:]=self.override['mode']
+            if self.state.position_disturbance:
+                self.state.disturbance_enabled[:] = self.override['disturbance_enabled']
+            else:
+                self.state.mode[:]=self.override['mode']
             self.state.free[:]=self.override['free']
             self.state.command[:]=self.override['command']*self.state.mode[:,None]
 
@@ -45,7 +49,7 @@ class ForceCommand(CommandTerm):
         if self.state.cfg.anchor_mode=='entry_pose':
             return d.root_pos_w+yaw_rotate(self.state.anchor_yaw,yaw_angle(d.root_quat_w))
         # Preserve our original link0 XY/world Z command convention. Solve local Z.
-        p=self._env.command_manager.get_command('ee_pose')
+        p=self._env.command_manager.get_command(self.cfg.anchor_command_name)
         origin=d.body_pos_w[:,self.link];q=d.body_quat_w[:,self.link]
         local=p[:,:3].clone();local[:,2]=0
         base=origin+quat_apply(q,local)
@@ -57,7 +61,12 @@ class ForceCommand(CommandTerm):
 
     def apply_force(self):
         d=self.robot.data
-        f=self.state.apply(self.anchor_world(),d.body_pos_w[:,self.ee],d.body_lin_vel_w[:,self.ee],d.root_quat_w)
+        if hasattr(self,'mixed'):
+            f=self.mixed.apply(self)
+        elif self.state.position_disturbance and self.state.cfg.position_disturbance_kind == 'direct_world_force_v1':
+            f=self.state.apply_direct(d.root_quat_w)
+        else:
+            f=self.state.apply(self.anchor_world(),d.body_pos_w[:,self.ee],d.body_lin_vel_w[:,self.ee],d.root_quat_w)
         # Local per-body wrench preserves other bodies' existing local disturbance buffers.
         flocal=quat_apply_inverse(d.body_quat_w[:,self.ee],f)[:,None,:]
         self.robot.set_external_force_and_torque(flocal,torch.zeros_like(flocal),body_ids=[self.ee])
@@ -68,6 +77,8 @@ class ForceCommandCfg(CommandTermCfg):
     class_type:type=ForceCommand
     resampling_time_range:tuple=(10.,10.)
     force_options:dict={}
+    position_disturbance:bool=False
+    anchor_command_name:str='ee_pose'
     debug_vis:bool=False
 
 
@@ -103,6 +114,15 @@ def position_mode_reward(env,command_name:str,std:float,asset_cfg:SceneEntityCfg
     from LeggedManip_Lab.tasks.manager_based.leggedmanip_lab.mdp.rewards import position_command_error_exp
     return position_command_error_exp(env,command_name,std,asset_cfg,link0_name)*(~term(env).state.mode)
 
+def position_mode_arm_deviation(env,asset_cfg:SceneEntityCfg):
+    """Keep A's original arm posture penalty only in position mode.
+
+    Retain the original joint selection and upright gate. Force mode receives
+    exactly zero, including when its desired force is nonzero.
+    """
+    from LeggedManip_Lab.tasks.manager_based.leggedmanip_lab.mdp.rewards import joint_deviation_l1
+    return joint_deviation_l1(env,asset_cfg)*(~term(env).state.mode)
+
 @configclass
 class EstimatorTruthCfg(ObservationGroupCfg):
     state=ObservationTermCfg(func=estimator_truth)
@@ -121,7 +141,7 @@ def base_a_cfg(device,num_envs):
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'hip_a'))
     from hip_schemes import apply_hip_scheme
     from low_speed_terms import LowSpeedMixtureCommand,low_speed_wheel_actual_l2,low_speed_wheel_target_l2
-    cfg=parse_env_cfg('A2W-Z1-WBC-WheelV2-Precision',device=device,num_envs=num_envs)
+    cfg=parse_env_cfg('A2W-NERO-WBC-WheelV2-Precision',device=device,num_envs=num_envs)
     apply_hip_scheme(cfg,'a')
     cfg.commands.base_velocity.class_type=LowSpeedMixtureCommand
     cfg.commands.base_velocity.rel_standing_envs=0.;cfg.commands.base_velocity.heading_command=False
@@ -136,10 +156,15 @@ def base_a_cfg(device,num_envs):
     return cfg
 
 
-def make_cfg(device,num_envs,force_cfg=None):
+def make_cfg(device,num_envs,force_cfg=None,*,position_disturbance=False):
     from dataclasses import asdict
     fc=force_cfg or ForceConfig();cfg=base_a_cfg(device,num_envs);before=reward_spec(cfg)
     cfg.commands.ee_force=ForceCommandCfg(force_options=asdict(fc),resampling_time_range=(fc.mode_interval_s,fc.mode_interval_s))
+    if position_disturbance:
+        cfg.commands.ee_force.position_disturbance = True
+        if fc.position_disturbance_kind == 'independent_spring_v1':
+            cfg.commands.disturbance_anchor = copy.deepcopy(cfg.commands.ee_pose)
+            cfg.commands.ee_force.anchor_command_name = 'disturbance_anchor'
     cfg.actions.joint_pos.class_type=ForcePositionAction
     cfg.observations.policy.history_length=fc.history_length
     cfg.observations.policy.pos_commands.func=masked_pose_command;cfg.observations.policy.pos_commands.params={}
@@ -147,13 +172,20 @@ def make_cfg(device,num_envs,force_cfg=None):
     cfg.observations.critic.ee_force_command=ObservationTermCfg(func=force_command_observation)
     cfg.observations.critic.ee_external_force=ObservationTermCfg(func=external_force_truth)
     cfg.observations.estimator=EstimatorTruthCfg()
+    if position_disturbance:
+        # Keep A's original position, orientation and posture rewards on every step.
+        after = reward_spec(cfg)
+        assert after == before
+        return cfg, {'task': 'position_disturbance', 'before': before, 'after': after,
+                     'force_tracking_rewards': [], 'disturbance': fc.position_disturbance_kind}
     for name in ('end_effector_position_tracking_exp','ee_position_medium','ee_position_fine'):
         getattr(cfg.rewards,name).func=position_mode_reward
+    cfg.rewards.arm_deviation.func=position_mode_arm_deviation
     for i,axis in enumerate('xyz'):
         setattr(cfg.rewards,'ee_force_'+axis,RewardTermCfg(func=axis_force_reward,weight=fc.axis_reward_weight,params={'axis':i}))
     after=reward_spec(cfg)
-    gated={'end_effector_position_tracking_exp','ee_position_medium','ee_position_fine'}
+    gated={'end_effector_position_tracking_exp','ee_position_medium','ee_position_fine','arm_deviation'}
     for name,old in before.items():
         assert old['weight']==after[name]['weight'] and old['params']==after[name]['params'],name
         if name not in gated:assert old==after[name],name
-    return cfg,{'base':'hip A + SDK software limits + no camera brackets + native delayed PD, NO gravity compensation','before':before,'after':after,'position_mode_gates':sorted(gated),'nonforce_reward_weights_and_params_unchanged':True}
+    return cfg,{'base':'hip A + SDK software limits + no camera brackets + native delayed PD, NO gravity compensation','before':before,'after':after,'position_mode_gates':sorted(gated),'nonforce_reward_weights_and_params_unchanged':True,'ablation':'arm_deviation disabled in force mode only; original position-mode function, weight and params preserved'}

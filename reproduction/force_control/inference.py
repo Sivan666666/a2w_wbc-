@@ -7,8 +7,8 @@ import torch
 from .core import impedance_external_command
 
 POLICY_TERMS = (
-    ('base_ang_vel', 3), ('projected_gravity', 3), ('joint_pos', 18),
-    ('joint_vel', 22), ('actions', 22), ('velocity_commands', 3),
+    ('base_ang_vel', 3), ('projected_gravity', 3), ('joint_pos', 19),
+    ('joint_vel', 23), ('actions', 23), ('velocity_commands', 3),
     ('pos_commands', 7), ('ee_force', 4),
 )
 
@@ -21,7 +21,7 @@ class PolicyHistory:
 
     def push(self, frame, reset=None):
         if frame.shape != self.buffer[:, 0].shape:
-            raise ValueError('Expected one scaled 82-dimensional observation frame per environment')
+            raise ValueError('Expected one scaled 85-dimensional observation frame per environment')
         first = ~self.initialized
         if reset is not None:
             first = first | reset.to(dtype=torch.bool, device=frame.device)

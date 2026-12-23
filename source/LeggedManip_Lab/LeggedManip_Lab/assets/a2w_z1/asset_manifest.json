@@ -1,7 +1,7 @@
 {
-  "source": "/mnt/sda/ps/leggedmanip-lab/runtime/assets/a2wz1_source/urdf/a2wz1.urdf",
+  "source": "a2wz1.urdf",
   "source_sha256": "0a857505af3f0004957c3523b5139e70c7c704dea025cf3d81a8a3ed742142d1",
-  "output_sha256": "799b9e8097851d1de38ac2db91b8ac9773dbbdcf6c972dfd102db8e1d4d2cd28",
+  "output_sha256": "f8d598db5526bc2416524bab35f0bd31769ad5200d87e01808334cf1f265cb98",
   "renamed_frames": {
     "base_link": "base",
     "base": "z1_mount",
@@ -12,7 +12,8 @@
     "free root supplied by simulator, not world URDF link",
     "four continuous wheel joints retain torque/speed limits",
     "gripper fixed at source zero pose: WBC does not control grasp",
-    "no mesh/shape or existing inertia changes"
+    "no mesh/shape or existing inertia changes",
+    "Arm joint position and effort limits match the official Z1 URDF."
   ],
   "massless_frames_given_1mg": [
     "z1_mount"

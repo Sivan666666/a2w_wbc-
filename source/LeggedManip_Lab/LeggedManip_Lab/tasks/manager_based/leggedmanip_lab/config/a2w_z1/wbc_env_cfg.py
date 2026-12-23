@@ -9,12 +9,12 @@ from ... import mdp
 from ..b2_z1.wbc_env_cfg import B2Z1WBCEnvCfg
 from ..b2_z1.agents.rsl_rl_ppo_cfg import B2Z1WBCPPORunnerCfg
 from LeggedManip_Lab.assets.a2w_z1.a2w_z1_articulation_cfg import (
-    A2W_Z1_CFG, POSITION_JOINTS, ACTIVE_JOINTS, WHEELS)
+    A2W_Z1_CFG, ACTIVE_JOINTS, ARM_POSITION_LIMITS_RAD, LEGS, POSITION_JOINTS, WHEELS)
 
 @configclass
 class A2WActionsCfg:
     joint_pos = mdp.JointPositionActionCfg(asset_name="robot", joint_names=POSITION_JOINTS,
-        scale=.25, use_default_offset=True, preserve_order=True, clip={".*":(-10.,10.)})
+        scale=.25, use_default_offset=True, preserve_order=True)
     wheel_vel = mdp.JointVelocityActionCfg(asset_name="robot", joint_names=WHEELS,
         scale=10., use_default_offset=False, preserve_order=True, clip={".*":(-3.,3.)})
 
@@ -24,6 +24,9 @@ class A2WZ1WBCEnvCfg(B2Z1WBCEnvCfg):
 
     def __post_init__(self):
         super().__post_init__()
+        # The parent sets a uniform clip. Override it after parent initialization.
+        # JointPositionAction applies this clip to the scaled, offset PD target.
+        self.actions.joint_pos.clip = {**dict.fromkeys(LEGS, (-10., 10.)), **ARM_POSITION_LIMITS_RAD}
         self.scene.robot = A2W_Z1_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
         for group in (self.observations.policy, self.observations.critic):
             group.joint_pos.params["joint_names"] = POSITION_JOINTS
